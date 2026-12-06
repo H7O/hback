@@ -34,8 +34,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- 11.0.1 brings Com.H.Threading.Scheduler 11.0.1, the first to act on <bom>. -->
-    <PackageReference Include="Com.H.Threading.Scheduler.DI" Version="11.0.1" />
+    <!-- Brings Com.H.Threading.Scheduler of the same version. 11.0.1 was the first to act on
+         <bom>, which hback's schedules rely on. 11.0.2 works out a task's <repeat> once on every
+         run where it was twice; hback's tasks have no <repeat>, so nothing changes for it. -->
+    <PackageReference Include="Com.H.Threading.Scheduler.DI" Version="11.0.2" />
     <PackageReference Include="Com.H.Net.Ssh" Version="11.0.0" />
     <PackageReference Include="Com.H.Data.Common" Version="11.0.0" />
     <PackageReference Include="Com.H.Extensions.Logging.File" Version="1.3.0" />
